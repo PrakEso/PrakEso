@@ -5,9 +5,38 @@
   "glassSurfaces": false,
   "generator": {
     "app": "axibridge",
-    "version": "3.22.7"
+    "version": "3.35.0"
   },
   "entries": [
+    {
+      "id": "20261211-211310-gx9a",
+      "title": "Präk",
+      "commanders": [
+        "Präk"
+      ],
+      "guild": {
+        "id": "90E6761F-F884-EF11-8465-06D1970130F4",
+        "name": "Yabbba Dabbba",
+        "tag": "DOO"
+      },
+      "dateStart": "2026-12-11T20:13:10.000Z",
+      "dateEnd": "2026-12-11T21:04:01.514Z",
+      "dateLabel": "11/12/2026 21:13:10 - 11/12/2026 22:04:01",
+      "url": "https://PrakEso.github.io/PrakEso/?report=20261211-211310-gx9a",
+      "publishedBy": "PrakEso",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 4,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 38,
+        "avgEnemySize": 85
+      }
+    },
     {
       "id": "20261211-192759-gn19",
       "title": "Präk",
