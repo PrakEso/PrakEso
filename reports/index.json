@@ -9,6 +9,40 @@
   },
   "entries": [
     {
+      "id": "20261214-201746-g05q",
+      "title": "Präk",
+      "commanders": [
+        "Präk"
+      ],
+      "guild": {
+        "id": "7ADEF17B-70E8-EE11-8467-122223FBD123",
+        "name": "Sanguis Vindictae",
+        "tag": "sV"
+      },
+      "dateStart": "2026-12-14T19:17:46.000Z",
+      "dateEnd": "2026-12-14T20:14:58.979Z",
+      "dateLabel": "14/12/2026 20:17:46 - 14/12/2026 21:14:58",
+      "url": "https://PrakEso.github.io/PrakEso/?report=20261214-201746-g05q",
+      "publishedBy": "PrakEso",
+      "summary": {
+        "borderlandsPct": 0.19444444444444445,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 29,
+            "color": "#ffffff"
+          },
+          {
+            "name": "Blue Borderlands",
+            "value": 7,
+            "color": "#3b82f6"
+          }
+        ],
+        "avgSquadSize": 25,
+        "avgEnemySize": 45
+      }
+    },
+    {
       "id": "20261211-211310-gx9a",
       "title": "Präk",
       "commanders": [
