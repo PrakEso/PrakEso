@@ -9,6 +9,40 @@
   },
   "entries": [
     {
+      "id": "20261229-215100-psjg",
+      "title": "Präk",
+      "commanders": [
+        "Präk"
+      ],
+      "guild": {
+        "id": "CBF9E9C2-1252-4870-AF85-E2B32C050F94",
+        "name": "Esoteriks",
+        "tag": "Eso"
+      },
+      "dateStart": "2026-12-29T20:51:00.000Z",
+      "dateEnd": "2026-12-29T22:01:32.176Z",
+      "dateLabel": "29/12/2026 21:51:00 - 29/12/2026 23:01:32",
+      "url": "https://PrakEso.github.io/PrakEso/?report=20261229-215100-psjg",
+      "publishedBy": "PrakEso",
+      "summary": {
+        "borderlandsPct": 0.68,
+        "mapSlices": [
+          {
+            "name": "Blue Borderlands",
+            "value": 17,
+            "color": "#3b82f6"
+          },
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 8,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 32,
+        "avgEnemySize": 40
+      }
+    },
+    {
       "id": "20261220-170543-run5",
       "title": "Präk",
       "commanders": [
